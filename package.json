@@ -1,0 +1,15 @@
+{
+  "name": "csv-puppeteer",
+  "version": "1.0.0",
+  "description": "A Node.js project to upload a CSV, select columns, and launch Puppeteer.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "puppeteer": "^22.6.5"
+  }
+}
